@@ -1,0 +1,519 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Essence Catering — Alta gastronomía inmersiva para eventos de lujo. Bodas, corporativos y celebraciones exclusivas en Lima, Perú.">
+    <meta property="og:title" content="Essence Catering | Scroll-Telling Experience">
+    <meta property="og:type" content="website">
+    <title>Essence Catering | Alta Gastronomía</title>
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+    <!-- Lenis CSS -->
+    <link rel="stylesheet" href="https://unpkg.com/lenis@1.1.13/dist/lenis.css">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- ====== PRELOADER ====== -->
+    <div class="preloader" id="preloader">
+        <div class="preloader-inner">
+            <img src="img/logo.png" alt="Essence Logo" class="preloader-logo">
+            <div class="preloader-bar"><div class="preloader-fill" id="preloaderFill"></div></div>
+            <span class="preloader-count" id="preloaderCount">0</span>
+        </div>
+    </div>
+
+
+
+    <!-- ====== NOISE GRAIN OVERLAY ====== -->
+    <div class="noise-overlay" aria-hidden="true"></div>
+
+    <!-- ====== NAVBAR ====== -->
+    <header class="navbar" id="navbar">
+        <a href="#inicio" class="logo"><img src="img/logo.png" alt="Essence Logo"></a>
+        <nav class="nav-desktop">
+            <ul class="nav-links">
+                <li><a href="#inicio">Inicio</a></li>
+                <li><a href="#servicios">Servicios</a></li>
+                <li><a href="#propuesta">Propuesta</a></li>
+                <li><a href="#galeria">Galería</a></li>
+                <li><a href="#nosotros">Nosotros</a></li>
+                <li><a href="#contacto" class="nav-cta">Contacto</a></li>
+            </ul>
+        </nav>
+        <button class="hamburger" id="hamburger" aria-label="Abrir menú">
+            <span></span><span></span><span></span>
+        </button>
+    </header>
+
+    <!-- ====== FULLSCREEN MENU OVERLAY ====== -->
+    <div class="menu-overlay" id="menuOverlay">
+        <nav>
+            <ul class="menu-list">
+                <li><a href="#inicio" class="menu-link" data-index="01">Inicio</a></li>
+                <li><a href="#servicios" class="menu-link" data-index="02">Servicios</a></li>
+                <li><a href="#propuesta" class="menu-link" data-index="03">Propuesta</a></li>
+                <li><a href="#galeria" class="menu-link" data-index="04">Galería</a></li>
+                <li><a href="#contacto" class="menu-link" data-index="05">Contacto</a></li>
+            </ul>
+        </nav>
+        <div class="menu-footer">
+            <p>essenzacatering2005@gmail.com</p>
+            <p>+51 981 535 028</p>
+        </div>
+    </div>
+
+    <main>
+        <!-- ====== 1. HERO ====== -->
+        <section class="hero" id="inicio">
+            <div class="hero-bg"></div>
+            <div class="hero-content">
+                <div class="hero-subtitle-wrap">
+                    <span class="hero-subtitle">Alta Gastronomía &middot; Lima, Perú</span>
+                </div>
+                <h1 class="hero-title" id="heroTitle">
+                    <span class="title-line"><span class="title-word">Sabor</span> <span class="title-word">que</span> <span class="title-word">se</span> <span class="title-word">recuerda,</span></span>
+                    <span class="title-line"><span class="title-word">experiencias</span> <span class="title-word">que</span> <span class="title-word">perduran.</span></span>
+                </h1>
+                <div class="btn-wrapper">
+                    <a href="#contacto" class="btn-magnetic" id="heroBtn">
+                        <span class="btn-text">Solicitar Presupuesto</span>
+                    </a>
+                </div>
+            </div>
+            <div class="scroll-indicator">
+                <span>Scroll</span>
+                <div class="scroll-line"></div>
+            </div>
+        </section>
+
+        <!-- ====== 2. SOCIAL PROOF ====== -->
+        <section class="social-proof">
+            <div class="proof-track">
+                <span class="proof-item">Hotel Westin</span>
+                <span class="proof-divider">&middot;</span>
+                <span class="proof-item">Club Regatas</span>
+                <span class="proof-divider">&middot;</span>
+                <span class="proof-item">Casa García Alvarado</span>
+                <span class="proof-divider">&middot;</span>
+                <span class="proof-item">Hacienda Mamacona</span>
+                <span class="proof-divider">&middot;</span>
+                <span class="proof-item">Villa Montefiori</span>
+                <span class="proof-divider">&middot;</span>
+                <span class="proof-item">Hotel Westin</span>
+                <span class="proof-divider">&middot;</span>
+                <span class="proof-item">Club Regatas</span>
+                <span class="proof-divider">&middot;</span>
+                <span class="proof-item">Casa García Alvarado</span>
+                <span class="proof-divider">&middot;</span>
+                <span class="proof-item">Hacienda Mamacona</span>
+                <span class="proof-divider">&middot;</span>
+                <span class="proof-item">Villa Montefiori</span>
+                <span class="proof-divider">&middot;</span>
+            </div>
+        </section>
+
+        <!-- ====== 3. SERVICIOS ====== -->
+        <section class="services-section section-pad" id="servicios">
+            <div class="section-label">
+                <span class="label-index">02</span>
+                <span class="label-line"></span>
+                <span class="label-text">Servicios</span>
+            </div>
+            <h2 class="big-title scrub-title">Experiencias<br>a Medida</h2>
+
+            <div class="services-grid">
+                <article class="s-card" data-service="bodas">
+                    <div class="s-card-img">
+                        <img src="https://images.unsplash.com/photo-1519225421980-715cb0215aed?q=80&w=800&auto=format&fit=crop" alt="Boda elegante" loading="lazy">
+                    </div>
+                    <div class="s-card-content">
+                        <span class="s-card-index">01</span>
+                        <h3>Bodas de Ensueño</h3>
+                        <p>Diseño de menús de autor y montaje espectacular para el día más importante de tu vida. Desde la ceremonia del cóctel hasta la cena de gala.</p>
+                    </div>
+                    <div class="s-card-glow"></div>
+                </article>
+
+                <article class="s-card" data-service="corporativos">
+                    <div class="s-card-img">
+                        <img src="https://images.unsplash.com/photo-1540575467063-178a50c2df87?q=80&w=800&auto=format&fit=crop" alt="Evento corporativo" loading="lazy">
+                    </div>
+                    <div class="s-card-content">
+                        <span class="s-card-index">02</span>
+                        <h3>Eventos Corporativos</h3>
+                        <p>Proyecta la mejor imagen de tu empresa. Coffee breaks ejecutivos, almuerzos de directorio y cenas de gala con servicio de protocolo.</p>
+                    </div>
+                    <div class="s-card-glow"></div>
+                </article>
+
+                <article class="s-card" data-service="celebraciones">
+                    <div class="s-card-img">
+                        <img src="https://images.unsplash.com/photo-1530103862676-de8c9debad1d?q=80&w=800&auto=format&fit=crop" alt="Celebración privada" loading="lazy">
+                    </div>
+                    <div class="s-card-content">
+                        <span class="s-card-index">03</span>
+                        <h3>Celebraciones Privadas</h3>
+                        <p>Aniversarios, cumpleaños y cenas íntimas. Chef privado a domicilio con servicio de sommelier y mixología de autor.</p>
+                    </div>
+                    <div class="s-card-glow"></div>
+                </article>
+            </div>
+        </section>
+
+        <!-- ====== 4. PROPUESTA GASTRONÓMICA ====== -->
+        <section class="propuesta-section section-pad" id="propuesta">
+            <div class="section-label">
+                <span class="label-index">03</span>
+                <span class="label-line"></span>
+                <span class="label-text">Propuesta</span>
+            </div>
+            <h2 class="big-title scrub-title">Propuesta<br>Gastronómica</h2>
+
+            <div class="propuesta-grid">
+                <div class="propuesta-col">
+                    <div class="accordion-item">
+                        <button class="accordion-trigger" aria-expanded="false">
+                            <span class="acc-title">Cena Servida &mdash; 3 a 5 Tiempos</span>
+                            <span class="acc-icon">+</span>
+                        </button>
+                        <div class="accordion-content">
+                            <p>Menú de alta cocina servido en mesa con servicio de guante blanco. Incluye amuse-bouche de bienvenida, entrada, plato principal, pre-postre y postre de autor. Maridaje con vinos seleccionados disponible.</p>
+                        </div>
+                    </div>
+                    <div class="accordion-item">
+                        <button class="accordion-trigger" aria-expanded="false">
+                            <span class="acc-title">Buffet de Estaciones Interactivas</span>
+                            <span class="acc-icon">+</span>
+                        </button>
+                        <div class="accordion-content">
+                            <p>Estaciones temáticas con chefs en vivo: Robata japonesa, pasta al momento, carving station de carnes premium, cevichería y barra de postres artesanales. Ideal para eventos de más de 100 personas.</p>
+                        </div>
+                    </div>
+                    <div class="accordion-item">
+                        <button class="accordion-trigger" aria-expanded="false">
+                            <span class="acc-title">Cóctel de Canapés &amp; Finger Food</span>
+                            <span class="acc-icon">+</span>
+                        </button>
+                        <div class="accordion-content">
+                            <p>Selección de bocados de autor servidos en bandeja por nuestro equipo. Tartaletas, brochetas, cucharitas degustación y mini hamburguesas gourmet. Perfecto para inauguraciones y after-office.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="propuesta-col propuesta-details">
+                    <h3>Servicios Integrales Incluidos</h3>
+                    <ul class="detail-list">
+                        <li>
+                            <span class="detail-icon">◆</span>
+                            <div><strong>Mixología de Autor</strong><br>Bartenders profesionales y barra libre personalizada.</div>
+                        </li>
+                        <li>
+                            <span class="detail-icon">◆</span>
+                            <div><strong>Menaje Premium</strong><br>Cristalería, vajilla de porcelana y mantelería de lino.</div>
+                        </li>
+                        <li>
+                            <span class="detail-icon">◆</span>
+                            <div><strong>Personal de Élite</strong><br>Mozos de guante blanco, capitán de servicio y sommelier.</div>
+                        </li>
+                        <li>
+                            <span class="detail-icon">◆</span>
+                            <div><strong>Dietas Especiales</strong><br>Menús veganos, kosher, sin gluten y sin lactosa.</div>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- ====== 5. EL PROCESO ====== -->
+        <section class="process-section section-pad" id="proceso">
+            <div class="section-label">
+                <span class="label-index">04</span>
+                <span class="label-line"></span>
+                <span class="label-text">Proceso</span>
+            </div>
+            <h2 class="big-title scrub-title">El Proceso<br>Essence</h2>
+
+            <div class="timeline">
+                <div class="timeline-track">
+                    <div class="timeline-fill" id="timelineFill"></div>
+                </div>
+                <div class="timeline-steps">
+                    <div class="t-step">
+                        <span class="t-number">01</span>
+                        <h3>Consulta Inicial</h3>
+                        <p>Entendemos tu visión, estilo y presupuesto. Te asesoramos en el formato ideal para tu evento.</p>
+                    </div>
+                    <div class="t-step">
+                        <span class="t-number">02</span>
+                        <h3>Degustación Privada</h3>
+                        <p>Una cata exclusiva con el Chef Sebastian para definir cada platillo de tu menú personalizado.</p>
+                    </div>
+                    <div class="t-step">
+                        <span class="t-number">03</span>
+                        <h3>Visita Técnica</h3>
+                        <p>Revisamos el venue, planificamos la logística, tiempos de servicio y el montaje completo.</p>
+                    </div>
+                    <div class="t-step">
+                        <span class="t-number">04</span>
+                        <h3>Día del Evento</h3>
+                        <p>Ejecución impecable. Tú solo disfrutas mientras nosotros nos encargamos de cada detalle.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ====== 6. GALERÍA (Horizontal Pinning) ====== -->
+        <section class="gallery-section" id="galeria">
+            <div class="section-label" style="padding: 0 5vw; margin-bottom: 2rem;">
+                <span class="label-index">05</span>
+                <span class="label-line"></span>
+                <span class="label-text">Galería</span>
+            </div>
+            <div class="gallery-pin-wrapper">
+                <div class="gallery-track" id="galleryTrack">
+                    <div class="g-item"><div class="g-img"><img src="https://images.unsplash.com/photo-1555244162-803834f70033?q=80&w=1200&auto=format&fit=crop" alt="Montaje de evento"></div><span>Montaje Impecable</span></div>
+                    <div class="g-item"><div class="g-img"><img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?q=80&w=1200&auto=format&fit=crop" alt="Alta cocina"></div><span>Alta Cocina</span></div>
+                    <div class="g-item"><div class="g-img"><img src="https://images.unsplash.com/photo-1546069901-ba9599a7e63c?q=80&w=1200&auto=format&fit=crop" alt="Ensalada gourmet"></div><span>Ingredientes Frescos</span></div>
+                    <div class="g-item"><div class="g-img"><img src="https://images.unsplash.com/photo-1514362545857-3bc16c4c7d1b?q=80&w=1200&auto=format&fit=crop" alt="Coctelería de autor elegante"></div><span>Coctelería de Autor</span></div>
+                    <div class="g-item"><div class="g-img"><img src="https://images.unsplash.com/photo-1560053608-13721e0d69e8?q=80&w=1200&auto=format&fit=crop" alt="Repostería"></div><span>Repostería Fina</span></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ====== 7. NOSOTROS + FAQ ====== -->
+        <section class="about-section section-pad" id="nosotros">
+            <div class="about-grid">
+                <div class="about-col">
+                    <div class="section-label">
+                        <span class="label-index">06</span>
+                        <span class="label-line"></span>
+                        <span class="label-text">Nosotros</span>
+                    </div>
+                    <h2 class="big-title scrub-title" style="font-size: clamp(2rem, 4vw, 3.5rem);">El Rostro<br>Detrás de<br>la Marca</h2>
+                    <p class="about-text">Essence Catering nace de la pasión de <strong>Sebastian Gutierrez</strong> por la alta cocina y el servicio impecable. Cada evento es una composición única donde los sabores locales de temporada se fusionan con técnicas internacionales.</p>
+                    <p class="about-text">Con más de una década sirviendo a las familias y empresas más exigentes de Lima, nuestra filosofía es simple: <em>no hay detalle pequeño.</em></p>
+                </div>
+                <div class="about-col faq-col">
+                    <h3 class="faq-title">Preguntas Frecuentes</h3>
+                    <div class="accordion-item">
+                        <button class="accordion-trigger" aria-expanded="false">
+                            <span class="acc-title">¿A partir de cuántos invitados atienden?</span>
+                            <span class="acc-icon">+</span>
+                        </button>
+                        <div class="accordion-content"><p>Nuestro servicio completo aplica a partir de 50 invitados. Para cenas íntimas (de 10 a 49), ofrecemos nuestro formato de Chef Privado a domicilio.</p></div>
+                    </div>
+                    <div class="accordion-item">
+                        <button class="accordion-trigger" aria-expanded="false">
+                            <span class="acc-title">¿El servicio incluye mobiliario y decoración?</span>
+                            <span class="acc-icon">+</span>
+                        </button>
+                        <div class="accordion-content"><p>Incluimos menaje completo (vajilla, cristalería, cubiertos y mantelería). El mobiliario (mesas, sillas, carpas) y la decoración floral pueden coordinarse con nuestros aliados estratégicos.</p></div>
+                    </div>
+                    <div class="accordion-item">
+                        <button class="accordion-trigger" aria-expanded="false">
+                            <span class="acc-title">¿Se desplazan fuera de Lima?</span>
+                            <span class="acc-icon">+</span>
+                        </button>
+                        <div class="accordion-content"><p>Sí. Hemos atendido eventos en Cieneguilla, Cañete, Paracas e Ica. El costo de movilización se cotiza según la distancia y logística requerida.</p></div>
+                    </div>
+                    <div class="accordion-item">
+                        <button class="accordion-trigger" aria-expanded="false">
+                            <span class="acc-title">¿Con cuánta anticipación debo reservar?</span>
+                            <span class="acc-icon">+</span>
+                        </button>
+                        <div class="accordion-content"><p>Recomendamos un mínimo de 3 meses de anticipación para bodas y eventos grandes, y 1 mes para eventos corporativos o celebraciones medianas.</p></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ====== 8. CONTACTO ====== -->
+        <section class="contact-section section-pad" id="contacto">
+            <div class="contact-grid">
+                <div class="contact-left">
+                    <div class="section-label">
+                        <span class="label-index">07</span>
+                        <span class="label-line"></span>
+                        <span class="label-text">Contacto</span>
+                    </div>
+                    <h2 class="big-title scrub-title" style="font-size: clamp(2rem, 4vw, 3.5rem);">Hablemos de<br>tu Evento</h2>
+                    
+                    <div class="lead-magnet">
+                        <p>Descarga nuestro catálogo con menús, fotos y precios referenciales.</p>
+                        <div class="btn-wrapper">
+                            <a href="#" class="btn-magnetic btn-outline">
+                                <span class="btn-text">Descargar Dossier 2026</span>
+                            </a>
+                        </div>
+                    </div>
+
+                    <div class="contact-info-block">
+                        <div class="info-row">
+                            <span class="info-label">Gerente General</span>
+                            <span class="info-value">Sebastian Gutierrez</span>
+                        </div>
+                        <div class="info-row">
+                            <span class="info-label">Teléfono</span>
+                            <a href="tel:+51981535028" class="info-value">+51 981 535 028</a>
+                        </div>
+                        <div class="info-row">
+                            <span class="info-label">Email</span>
+                            <a href="mailto:essenzacatering2005@gmail.com" class="info-value">essenzacatering2005@gmail.com</a>
+                        </div>
+                        <div class="info-row">
+                            <span class="info-label">Instagram</span>
+                            <a href="#" class="info-value">@essencecatering</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="contact-right">
+                    <form id="contactForm" action="#">
+                        <div class="input-group">
+                            <input type="text" id="c-nombre" name="nombre" required placeholder=" ">
+                            <label for="c-nombre">Nombre Completo</label>
+                            <span class="input-line"></span>
+                        </div>
+                        <div class="input-group">
+                            <input type="email" id="c-email" name="email" required placeholder=" ">
+                            <label for="c-email">Correo Electrónico</label>
+                            <span class="input-line"></span>
+                        </div>
+                        <div class="form-row">
+                            <div class="input-group">
+                                <input type="number" id="c-invitados" name="invitados" required placeholder=" " min="10">
+                                <label for="c-invitados">Nº Invitados</label>
+                                <span class="input-line"></span>
+                            </div>
+                            <div class="input-group">
+                                <select id="c-tipo" name="tipo" required>
+                                    <option value="" disabled selected></option>
+                                    <option value="boda">Boda</option>
+                                    <option value="corporativo">Corporativo</option>
+                                    <option value="celebracion">Celebración</option>
+                                    <option value="otro">Otro</option>
+                                </select>
+                                <label for="c-tipo">Tipo de Evento</label>
+                                <span class="input-line"></span>
+                            </div>
+                        </div>
+                        <div class="input-group">
+                            <textarea id="c-mensaje" name="mensaje" required placeholder=" "></textarea>
+                            <label for="c-mensaje">Cuéntanos sobre tu evento</label>
+                            <span class="input-line"></span>
+                        </div>
+                        <div class="btn-wrapper" style="margin-top: 2rem;">
+                            <button type="submit" class="btn-magnetic">
+                                <span class="btn-text">Enviar Solicitud</span>
+                            </button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- ====== MEGA FOOTER ====== -->
+    <footer class="site-footer">
+        <div class="footer-cta">
+            <h2 class="footer-cta-title">¿Listo para crear algo extraordinario?</h2>
+            <div class="btn-wrapper">
+                <a href="#contacto" class="btn-magnetic">
+                    <span class="btn-text">Cotizar Mi Evento</span>
+                </a>
+            </div>
+        </div>
+
+        <div class="footer-divider"></div>
+
+        <div class="footer-grid">
+            <div class="footer-col footer-brand">
+                <a href="#inicio" class="footer-logo"><img src="img/logo.png" alt="Essence Logo"></a>
+                <p class="footer-tagline">Alta gastronomía para eventos de lujo. Sabor que se recuerda, experiencias que perduran.</p>
+                <div class="footer-social">
+                    <a href="https://instagram.com/essencecatering" target="_blank" rel="noopener noreferrer" aria-label="Instagram">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="5"/><circle cx="17.5" cy="6.5" r="1.5" fill="currentColor" stroke="none"/></svg>
+                    </a>
+                    <a href="https://facebook.com/essencecatering" target="_blank" rel="noopener noreferrer" aria-label="Facebook">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+                    </a>
+                    <a href="https://wa.me/51981535028" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+                    </a>
+                </div>
+            </div>
+
+            <div class="footer-col">
+                <h4 class="footer-heading">Navegación</h4>
+                <ul class="footer-links">
+                    <li><a href="#inicio">Inicio</a></li>
+                    <li><a href="#servicios">Servicios</a></li>
+                    <li><a href="#propuesta">Propuesta Gastronómica</a></li>
+                    <li><a href="#galeria">Galería</a></li>
+                    <li><a href="#nosotros">Nosotros</a></li>
+                    <li><a href="#contacto">Contacto</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-col">
+                <h4 class="footer-heading">Servicios</h4>
+                <ul class="footer-links">
+                    <li><a href="#servicios">Bodas de Ensueño</a></li>
+                    <li><a href="#servicios">Eventos Corporativos</a></li>
+                    <li><a href="#servicios">Celebraciones Privadas</a></li>
+                    <li><a href="#propuesta">Menú de Degustación</a></li>
+                    <li><a href="#propuesta">Chef Privado a Domicilio</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-col">
+                <h4 class="footer-heading">Contacto</h4>
+                <ul class="footer-links footer-contact">
+                    <li>
+                        <span class="fc-label">Gerente General</span>
+                        <span>Sebastian Gutierrez</span>
+                    </li>
+                    <li>
+                        <span class="fc-label">Teléfono</span>
+                        <a href="tel:+51981535028">+51 981 535 028</a>
+                    </li>
+                    <li>
+                        <span class="fc-label">Email</span>
+                        <a href="mailto:essenzacatering2005@gmail.com">essenzacatering2005@gmail.com</a>
+                    </li>
+                    <li>
+                        <span class="fc-label">Ubicación</span>
+                        <span>Lima, Perú</span>
+                    </li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="footer-divider"></div>
+
+        <div class="footer-bottom">
+            <p>&copy; 2026 Essence Catering. Todos los derechos reservados.</p>
+            <p class="footer-credit">Diseñado con pasión por la excelencia.</p>
+        </div>
+    </footer>
+
+    <!-- ====== WHATSAPP FLOTANTE ====== -->
+    <a href="https://wa.me/51981535028?text=Hola%20Essence%2C%20me%20interesa%20cotizar%20un%20evento" class="whatsapp-float" target="_blank" rel="noopener noreferrer" aria-label="Contactar por WhatsApp">
+        <svg viewBox="0 0 32 32" width="28" height="28" fill="currentColor"><path d="M16.004 3.2C9.054 3.2 3.4 8.854 3.4 15.804c0 2.244.588 4.432 1.708 6.36L3.2 28.8l6.836-1.792a12.56 12.56 0 0 0 5.968 1.516h.004c6.948 0 12.592-5.652 12.596-12.6.004-3.368-1.308-6.532-3.696-8.916A12.546 12.546 0 0 0 16.004 3.2zm0 23.04h-.004a10.44 10.44 0 0 1-5.316-1.456l-.38-.228-3.948 1.036 1.052-3.848-.248-.396A10.4 10.4 0 0 1 5.56 15.804c0-5.756 4.684-10.44 10.448-10.44 2.788 0 5.412 1.088 7.384 3.064a10.39 10.39 0 0 1 3.048 7.384c-.004 5.76-4.688 10.428-10.436 10.428zm5.728-7.816c-.316-.156-1.86-.916-2.148-1.02-.288-.108-.496-.156-.708.156-.208.316-.816 1.02-.996 1.228-.184.212-.364.236-.68.08-.316-.16-1.332-.492-2.54-1.564-.936-.836-1.572-1.868-1.756-2.184-.184-.316-.02-.484.14-.64.14-.144.316-.368.472-.552.16-.184.212-.316.316-.524.108-.212.056-.396-.024-.552-.08-.16-.708-1.708-.968-2.34-.256-.612-.516-.528-.708-.54-.184-.008-.396-.012-.608-.012s-.552.08-.844.396c-.288.316-1.1 1.076-1.1 2.624s1.128 3.044 1.284 3.256c.16.212 2.22 3.388 5.376 4.752.752.324 1.34.516 1.796.664.756.24 1.44.204 1.984.124.604-.088 1.86-.76 2.124-1.496.264-.736.264-1.368.184-1.496-.076-.132-.284-.212-.6-.368z"/></svg>
+    </a>
+
+    <!-- ====== SCRIPTS ====== -->
+    <script src="https://unpkg.com/lenis@1.1.13/dist/lenis.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+
+    <script src="js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Arte culinario y presentación visual de los eventos de Essence Catering.">
+    <meta property="og:title" content="Galería | Essence Catering">
+    <meta property="og:image" content="https://images.unsplash.com/photo-1555244162-803834f70033?q=80&w=1200&auto=format&fit=crop">
+    <title>Galería | Essence Catering</title>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+    <style>body { padding-top: 100px; }</style>
+</head>
+<body>
+
+    <header class="navbar" id="navbar" role="banner">
+        <a href="index.html" class="logo" aria-label="Ir al inicio">ESSENCE</a>
+        
+        <div class="hamburger" id="hamburger" aria-label="Abrir menú">
+            <span></span><span></span><span></span>
+        </div>
+
+        <nav id="nav-menu" aria-label="Navegación principal">
+            <ul class="nav-links">
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="nosotros.html">Nosotros</a></li>
+                <li><a href="servicios.html">Servicios</a></li>
+                <li><a href="galeria.html" style="color: var(--color-primary);">Galería</a></li>
+                <li><a href="contacto.html">Contacto</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="section-padding gallery-section" id="galeria" aria-labelledby="galeria-titulo" style="min-height: 80vh;">
+            <div class="section-header anim-slide-down">
+                <h2 id="galeria-titulo">Arte Culinario</h2>
+                <p>Una mirada a la presentación impecable de nuestros eventos.</p>
+            </div>
+
+            <div class="masonry-grid">
+                <img src="https://images.unsplash.com/photo-1555244162-803834f70033?q=80&w=800&auto=format&fit=crop" alt="Montaje" class="anim-zoom delay-1" loading="lazy">
+                <img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?q=80&w=800&auto=format&fit=crop" alt="Salmón" class="anim-zoom delay-2" loading="lazy">
+                <img src="https://images.unsplash.com/photo-1546069901-ba9599a7e63c?q=80&w=800&auto=format&fit=crop" alt="Ensalada" class="anim-zoom delay-3" loading="lazy">
+                <img src="https://images.unsplash.com/photo-1466978913421-bac2e5e75e4e?q=80&w=800&auto=format&fit=crop" alt="Cóctel" class="anim-zoom delay-1" loading="lazy">
+                <img src="https://images.unsplash.com/photo-1560053608-13721e0d69e8?q=80&w=800&auto=format&fit=crop" alt="Postre" class="anim-zoom delay-2" loading="lazy">
+            </div>
+        </section>
+    </main>
+
+    <!-- MEGA FOOTER GLOBAL -->
+    <footer class="mega-footer">
+        <div class="footer-container">
+            <div class="footer-col brand-col">
+                <h2>ESSENCE</h2>
+                <p>Sabor que se recuerda, experiencias que perduran. Alta gastronomía para eventos de lujo.</p>
+                <div class="social-links">
+                    <a href="#" aria-label="Instagram">IG</a>
+                    <a href="#" aria-label="Facebook">FB</a>
+                    <a href="#" aria-label="LinkedIn">IN</a>
+                </div>
+            </div>
+            <div class="footer-col">
+                <h3>Navegación</h3>
+                <ul>
+                    <li><a href="index.html">Inicio</a></li>
+                    <li><a href="nosotros.html">Nosotros</a></li>
+                    <li><a href="servicios.html">Servicios</a></li>
+                    <li><a href="galeria.html">Galería</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h3>Contacto</h3>
+                <ul>
+                    <li>📞 +51 981 535 028</li>
+                    <li>✉️ essenzacatering2005@gmail.com</li>
+                    <li>📍 Lima, Perú</li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Essence Catering. Todos los derechos reservados.</p>
+        </div>
+    </footer>
+
+    <!-- WhatsApp -->
+    <a href="https://wa.me/51981535028" class="whatsapp-float anim-pulse" target="_blank" rel="noopener noreferrer">
+        <svg viewBox="0 0 24 24" fill="currentColor" width="30" height="30"><path d="M12.031 21.171l-2.825-1.523-3.665.986 1.01-3.523-1.632-2.731C3.896 12.639 3.5 10.874 3.5 9c0-4.686 3.814-8.5 8.5-8.5 4.685 0 8.5 3.814 8.5 8.5s-3.815 8.5-8.469 8.5c-1.597 0-3.136-.43-4.464-1.229h-.001l4.465 4.9zm1.055-15.025c-4.48 0-8.125 3.644-8.125 8.124 0 1.542.433 3.036 1.258 4.298l-1.077 3.754 3.834-1.031c1.223.766 2.65 1.171 4.11 1.171h.003c4.478 0 8.123-3.644 8.123-8.123 0-2.17-.845-4.212-2.381-5.748-1.536-1.535-3.578-2.381-5.748-2.381h.003z"/><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.888-.788-1.489-1.761-1.662-2.06-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347"/></svg>
+    </a>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
